@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://open.example/sitemap.xml

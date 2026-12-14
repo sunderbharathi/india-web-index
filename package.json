@@ -1,0 +1,14 @@
+{
+  "name": "india-web-index",
+  "version": "0.1.0",
+  "description": "Open method and tool for a monthly India Web Index: AI-crawler access, AI-readiness basics, field speed, Indic-script share.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "https://github.com/sunderbharathi/india-web-index",
+  "bin": { "india-web-index": "src/cli.js", "indic-share": "src/indic.js" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js --domains examples/fixture/domains.txt --fixture examples/fixture --out out --delay 0"
+  },
+  "engines": { "node": ">=20" }
+}

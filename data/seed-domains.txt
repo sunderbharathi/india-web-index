@@ -1,0 +1,29 @@
+# Seed list, NOT a ranking and not a representative sample.
+# Selection rule: well-known public websites of Indian government or public
+# bodies, public education institutions, and widely read news publishers, one
+# bare domain each. Alphabetical within each group.
+# Inclusion says nothing about quality. Propose changes by pull request.
+
+# Government and public bodies
+data.gov.in
+india.gov.in
+isro.gov.in
+mygov.in
+pib.gov.in
+rbi.org.in
+
+# Education
+du.ac.in
+ignou.ac.in
+iisc.ac.in
+iitb.ac.in
+iitm.ac.in
+ncert.nic.in
+
+# News
+dinamalar.com
+hindustantimes.com
+indianexpress.com
+jagran.com
+ndtv.com
+thehindu.com
