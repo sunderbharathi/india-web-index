@@ -16,7 +16,8 @@ async function follow(get, url, check = async () => true) {
     if (!(await check(url))) return { status: 0, text: '', type: '', skipped: true, url };
     const res = await get(url);
     if (!isRedirect(res)) return { ...res, url };
-    url = new URL(res.location, url).href;
+    try { url = new URL(res.location, url).href; }
+    catch { break; } // a malformed Location header must not end the whole run
   }
   return { status: 0, text: '', type: '', url };
 }
